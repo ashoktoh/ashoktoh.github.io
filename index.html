@@ -1,0 +1,1180 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>两性那点事_亲密关系沟通与情感科普_婚恋心理与相处技巧</title>
+<meta name="description" content="两性那点事聚焦亲密关系中的沟通、边界与情感科普，提供婚恋心理科普、相处技巧、真实案例解析、关系自测清单与常见问题解答，适合情侣、夫妻及关注情感成长的人阅读参考。">
+<meta name="keywords" content="亲密关系沟通,婚恋心理,情感科普,相处技巧,关系边界">
+<style>
+:root{
+  --ink:#1f1b24;
+  --ink-2:#413a48;
+  --muted:#6f6779;
+  --line:#e8e2ec;
+  --bg:#faf7fb;
+  --panel:#ffffff;
+  --rose:#c04a6b;
+  --rose-deep:#8f2f4c;
+  --rose-soft:#fbeef2;
+  --plum:#4b2f52;
+  --teal:#2f6f6a;
+  --teal-soft:#e8f3f2;
+  --gold:#b07d2b;
+  --gold-soft:#fdf4e3;
+  --radius:14px;
+  --radius-sm:8px;
+  --shadow:0 2px 10px rgba(60,30,60,.06);
+  --shadow-lg:0 10px 30px rgba(60,30,60,.10);
+  --sticky-h:104px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--font);
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:var(--rose-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0}
+[id]{scroll-margin-top:calc(var(--sticky-h) + 12px)}
+
+/* ============ 吸顶公告条 ============ */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:linear-gradient(90deg,var(--plum),var(--rose-deep));
+  color:#fff;
+  font-size:13.5px;
+  letter-spacing:.2px;
+}
+.topbar-inner{
+  max-width:1320px;margin:0 auto;padding:8px 20px;
+  display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+}
+.topbar .dot{
+  width:7px;height:7px;border-radius:50%;background:#ffd6a5;
+  box-shadow:0 0 0 3px rgba(255,214,165,.25);
+  flex:none;
+}
+.topbar strong{font-weight:600;color:#ffe9b8}
+.topbar a{color:#fff;text-decoration:underline;text-underline-offset:3px;opacity:.92}
+.topbar .spacer{margin-left:auto}
+
+/* ============ 吸顶页头 ============ */
+.site-header{
+  position:sticky;top:34px;z-index:55;
+  background:rgba(255,255,255,.96);
+  backdrop-filter:saturate(160%) blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1320px;margin:0 auto;padding:12px 20px;
+  display:flex;align-items:center;gap:18px;flex-wrap:wrap;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand-mark{
+  width:42px;height:42px;border-radius:12px;
+  background:linear-gradient(140deg,var(--rose),var(--plum));
+  display:grid;place-items:center;flex:none;
+  box-shadow:var(--shadow);
+}
+.brand-name{font-size:19px;font-weight:700;letter-spacing:.5px;color:var(--ink)}
+.brand-sub{font-size:11.5px;color:var(--muted);letter-spacing:1.5px;line-height:1}
+.main-nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:6px}
+.main-nav a{
+  font-size:14.5px;color:var(--ink-2);padding:6px 11px;border-radius:99px;
+  text-decoration:none;white-space:nowrap;
+}
+.main-nav a:hover{background:var(--rose-soft);color:var(--rose-deep)}
+.header-tools{display:flex;align-items:center;gap:10px;margin-left:auto}
+.search-box{
+  display:flex;align-items:center;gap:6px;
+  border:1px solid var(--line);border-radius:99px;padding:4px 6px 4px 12px;
+  background:#fff;
+}
+.search-box input{
+  border:0;outline:0;font:inherit;font-size:13.5px;width:150px;color:var(--ink);
+  background:transparent;
+}
+.search-box button{
+  border:0;border-radius:99px;background:var(--rose);color:#fff;
+  font:inherit;font-size:13px;padding:5px 13px;cursor:pointer;
+}
+.search-box button:hover{background:var(--rose-deep)}
+.btn-ghost{
+  display:inline-flex;align-items:center;gap:6px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  font:inherit;font-size:13.5px;padding:7px 14px;border-radius:99px;cursor:pointer;
+}
+.btn-ghost:hover{border-color:var(--rose);color:var(--rose-deep)}
+:focus-visible{outline:2px solid var(--teal);outline-offset:2px;border-radius:4px}
+
+/* ============ 通用容器 ============ */
+.wrap{max-width:1320px;margin:0 auto;padding:0 20px}
+.layout{
+  display:grid;
+  grid-template-columns:186px minmax(0,1fr) 248px;
+  gap:28px;
+  align-items:start;
+  padding-top:28px;
+}
+@media (max-width:1180px){
+  .layout{grid-template-columns:170px minmax(0,1fr);}
+  .col-right{display:none}
+}
+@media (max-width:1024px){
+  .layout{grid-template-columns:minmax(0,1fr);}
+  .col-left{order:2}
+  .col-main{order:1}
+  .main-nav{order:3;width:100%;margin-left:0;overflow-x:auto;flex-wrap:nowrap;padding-bottom:2px}
+}
+
+/* ============ 首屏 ============ */
+.hero{
+  position:relative;
+  margin-top:26px;
+  border-radius:22px;
+  overflow:hidden;
+  background:
+    radial-gradient(900px 340px at 88% -10%,rgba(192,74,107,.16),transparent 62%),
+    radial-gradient(700px 300px at 6% 110%,rgba(47,111,106,.14),transparent 60%),
+    #fff;
+  border:1px solid var(--line);
+  box-shadow:var(--shadow-lg);
+}
+.hero-grid{
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+  gap:20px;align-items:center;
+  padding:38px 40px 34px;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;letter-spacing:1.6px;color:var(--rose-deep);
+  background:var(--rose-soft);border-radius:99px;padding:4px 14px;font-weight:600;
+}
+.hero h1{
+  font-size:clamp(30px,4.4vw,46px);
+  letter-spacing:1px;
+  margin:16px 0 6px;
+  color:var(--plum);
+}
+.hero h1 .h1-mark{
+  background:linear-gradient(transparent 62%,rgba(192,74,107,.22) 62%);
+  padding:0 2px;
+}
+.hero-lead{font-size:16px;color:var(--ink-2);max-width:34em;margin:10px 0 0}
+.hero-meta{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:13px;color:var(--muted)}
+.hero-meta b{display:block;font-size:20px;color:var(--rose-deep);line-height:1.2}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn-primary{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--rose);color:#fff;font-size:14.5px;font-weight:600;
+  padding:11px 22px;border-radius:99px;text-decoration:none;
+  box-shadow:0 6px 16px rgba(192,74,107,.28);
+}
+.btn-primary:hover{background:var(--rose-deep);text-decoration:none}
+.btn-outline{
+  display:inline-flex;align-items:center;gap:8px;
+  border:1px solid var(--rose);color:var(--rose-deep);font-size:14.5px;font-weight:600;
+  padding:10px 20px;border-radius:99px;text-decoration:none;background:#fff;
+}
+.btn-outline:hover{background:var(--rose-soft);text-decoration:none}
+.hero-art{position:relative;display:grid;place-items:center}
+.hero-art svg{width:100%;max-width:360px;height:auto}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:minmax(0,1fr);padding:28px 22px}
+  .hero-art{order:-1;max-width:280px;margin:0 auto}
+}
+
+/* ============ 板块通用 ============ */
+.section{margin-top:34px}
+.section-head{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.section-head h2{
+  font-size:20.5px;color:var(--plum);letter-spacing:.4px;
+  display:flex;align-items:center;gap:9px;
+}
+.section-head h2::before{
+  content:"";width:5px;height:19px;border-radius:3px;
+  background:linear-gradient(var(--rose),var(--plum));flex:none;
+}
+.section-head .desc{font-size:13px;color:var(--muted);margin-left:auto}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);
+}
+
+/* 概览 */
+.overview{
+  padding:24px 26px;font-size:15.5px;color:var(--ink-2);
+}
+.overview p{margin:0 0 12px}
+.overview p:last-child{margin-bottom:0}
+.overview .hl{color:var(--rose-deep);font-weight:600}
+
+/* 精选卡片 */
+.pick-grid{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;
+}
+@media (max-width:860px){.pick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.pick-grid{grid-template-columns:minmax(0,1fr)}}
+.pick-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease;
+}
+.pick-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:#e0d3e6}
+.pick-card .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--rose-soft)}
+.pick-card .thumb img{width:100%;height:100%;object-fit:cover}
+.pick-card .kind{
+  position:absolute;left:10px;top:10px;
+  background:rgba(31,27,36,.72);color:#fff;font-size:11.5px;
+  padding:3px 9px;border-radius:99px;letter-spacing:.4px;backdrop-filter:blur(4px);
+}
+.pick-card .body{padding:13px 15px 15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.pick-card h3{font-size:15.5px;color:var(--ink)}
+.pick-card p{font-size:13.5px;color:var(--muted);margin:0;line-height:1.65;flex:1}
+.tag-row{display:flex;gap:6px;flex-wrap:wrap}
+.tag{
+  font-size:11.5px;color:var(--teal);background:var(--teal-soft);
+  padding:2px 8px;border-radius:99px;white-space:nowrap;
+}
+.tag.rose{color:var(--rose-deep);background:var(--rose-soft)}
+.tag.gold{color:var(--gold);background:var(--gold-soft)}
+.card-foot{
+  display:flex;align-items:center;gap:10px;font-size:12px;color:var(--muted);
+  border-top:1px dashed var(--line);padding-top:9px;
+}
+.card-foot .hot{margin-left:auto;color:var(--rose-deep);font-weight:600}
+
+/* 更新动态 */
+.update-list{list-style:none;margin:0;padding:6px 0}
+.update-list li{
+  display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:12px;
+  align-items:baseline;padding:11px 20px;border-bottom:1px solid var(--line);
+}
+.update-list li:last-child{border-bottom:0}
+.update-list .t{font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.update-list .n{font-weight:600;color:var(--ink);font-size:14.5px}
+.update-list .n small{font-weight:400;color:var(--muted);margin-left:8px;font-size:13px}
+.update-list .badge{
+  font-size:11.5px;color:var(--rose-deep);background:var(--rose-soft);
+  padding:2px 9px;border-radius:99px;white-space:nowrap;
+}
+@media (max-width:560px){
+  .update-list li{grid-template-columns:minmax(0,1fr) auto;gap:4px 10px}
+  .update-list .t{grid-column:1/-1;font-size:12px}
+  .update-list .n small{display:block;margin-left:0}
+}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media (max-width:860px){.cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cat-item{
+  display:flex;flex-direction:column;gap:3px;
+  padding:14px 15px;border-radius:var(--radius-sm);
+  background:#fff;border:1px solid var(--line);text-decoration:none;color:var(--ink);
+  transition:border-color .15s ease,background .15s ease;
+}
+.cat-item:hover{border-color:var(--rose);background:var(--rose-soft);text-decoration:none}
+.cat-item b{font-size:14.5px}
+.cat-item span{font-size:12.5px;color:var(--muted)}
+
+/* 深度解析 */
+.deep{padding:26px 28px}
+.deep h2{font-size:21px;color:var(--plum);margin-bottom:6px}
+.deep h3{
+  font-size:16.5px;color:var(--rose-deep);margin:22px 0 8px;
+  padding-left:11px;border-left:3px solid var(--rose);line-height:1.5;
+}
+.deep p{margin:0 0 11px;font-size:15.3px;color:var(--ink-2)}
+.deep ul{margin:0 0 12px;padding-left:20px;font-size:15px;color:var(--ink-2)}
+.deep li{margin-bottom:6px}
+.deep .callout{
+  background:var(--teal-soft);border-left:3px solid var(--teal);
+  border-radius:0 var(--radius-sm) var(--radius-sm) 0;
+  padding:12px 16px;font-size:14.5px;color:#24544f;margin:14px 0;
+}
+
+/* 体验指南步骤 */
+.steps{display:grid;gap:12px;counter-reset:step}
+.step{
+  display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 18px;
+}
+.step .num{
+  counter-increment:step;width:34px;height:34px;border-radius:50%;
+  display:grid;place-items:center;font-size:14px;font-weight:700;
+  background:var(--rose-soft);color:var(--rose-deep);
+}
+.step .num::before{content:counter(step,decimal-leading-zero)}
+.step h3{font-size:15.5px;color:var(--ink);margin-bottom:4px}
+.step p{margin:0;font-size:14px;color:var(--muted);line-height:1.7}
+
+/* FAQ */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:0 18px;margin-bottom:10px;
+}
+.faq details[open]{border-color:#e2cfd9;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:14px 0;font-size:15px;font-weight:600;color:var(--ink);
+  list-style:none;display:flex;align-items:center;gap:10px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{
+  content:"+";flex:none;width:20px;height:20px;border-radius:50%;
+  display:grid;place-items:center;background:var(--rose-soft);color:var(--rose-deep);
+  font-size:14px;font-weight:700;line-height:1;
+}
+.faq details[open] summary::before{content:"−"}
+.faq .ans{padding:0 0 15px 30px;font-size:14.5px;color:var(--ink-2);line-height:1.78}
+.faq .ans p{margin:0 0 8px}
+.faq .ans p:last-child{margin:0}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:720px){.comments{grid-template-columns:minmax(0,1fr)}}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:13px 15px;display:flex;flex-direction:column;gap:6px;
+}
+.comment .who{display:flex;align-items:center;gap:8px;font-size:13px}
+.comment .avatar{
+  width:26px;height:26px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-size:12px;font-weight:700;color:#fff;background:var(--plum);
+}
+.comment .who b{color:var(--ink)}
+.comment .who time{margin-left:auto;font-size:11.5px;color:var(--muted)}
+.comment p{margin:0;font-size:13.8px;color:var(--ink-2);line-height:1.68}
+.comment .ref{font-size:12px;color:var(--teal)}
+
+/* 资讯 */
+.news{display:grid;gap:12px}
+.news-item{
+  display:grid;grid-template-columns:132px minmax(0,1fr);gap:16px;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:12px;align-items:center;
+}
+.news-item img{width:100%;height:92px;object-fit:cover;border-radius:var(--radius-sm)}
+.news-item h3{font-size:15px;color:var(--ink);margin-bottom:4px}
+.news-item p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.65}
+.news-item .date{font-size:12px;color:var(--rose-deep);font-weight:600;margin-bottom:3px}
+@media (max-width:560px){
+  .news-item{grid-template-columns:minmax(0,1fr)}
+  .news-item img{height:150px}
+}
+
+/* 相关推荐 标签索引 */
+.rel-tags{display:flex;flex-wrap:wrap;gap:9px}
+.rel-tags a{
+  font-size:13.5px;color:var(--ink-2);background:#fff;
+  border:1px solid var(--line);border-radius:99px;padding:6px 15px;text-decoration:none;
+}
+.rel-tags a:hover{border-color:var(--rose);color:var(--rose-deep);background:var(--rose-soft);text-decoration:none}
+.rel-tags a i{font-style:normal;color:var(--muted);font-size:12px;margin-left:5px}
+
+/* 榜单 */
+.rank{list-style:none;margin:0;padding:4px 0}
+.rank li{
+  display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:12px;
+  align-items:center;padding:11px 20px;border-bottom:1px solid var(--line);
+}
+.rank li:last-child{border-bottom:0}
+.rank .idx{
+  font-size:14px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums;
+}
+.rank li:nth-child(-n+3) .idx{color:var(--rose)}
+.rank .name{font-size:14.5px;font-weight:600;color:var(--ink)}
+.rank .name small{display:block;font-weight:400;font-size:12.5px;color:var(--muted)}
+.rank .score{font-size:13px;color:var(--rose-deep);font-weight:700}
+
+/* ============ 左栏 ============ */
+.col-left{position:sticky;top:calc(var(--sticky-h) + 16px)}
+.side-block{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;margin-bottom:16px;box-shadow:var(--shadow);
+}
+.side-title{
+  font-size:13px;letter-spacing:1.4px;color:var(--muted);font-weight:600;
+  padding:12px 16px;border-bottom:1px solid var(--line);background:#fdfbfd;
+}
+.channel-nav{display:flex;flex-direction:column;padding:6px}
+.channel-nav a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  font-size:14px;color:var(--ink-2);padding:8px 10px;border-radius:var(--radius-sm);
+  text-decoration:none;
+}
+.channel-nav a:hover{background:var(--rose-soft);color:var(--rose-deep);text-decoration:none}
+.channel-nav a i{font-style:normal;font-size:11.5px;color:var(--muted)}
+.side-note{padding:14px 16px;font-size:12.8px;color:var(--muted);line-height:1.7}
+.side-note b{color:var(--ink-2)}
+
+/* ============ 右栏 ============ */
+.col-right{position:sticky;top:calc(var(--sticky-h) + 16px)}
+.hot-list{list-style:none;margin:0;padding:8px 14px 14px;counter-reset:h}
+.hot-list li{counter-increment:h;padding:8px 0;border-bottom:1px dashed var(--line);font-size:13.8px}
+.hot-list li:last-child{border-bottom:0}
+.hot-list li a{display:flex;gap:9px;color:var(--ink-2);text-decoration:none;line-height:1.55}
+.hot-list li a::before{
+  content:counter(h);flex:none;width:18px;height:18px;border-radius:5px;
+  background:var(--rose-soft);color:var(--rose-deep);font-size:11.5px;font-weight:700;
+  display:grid;place-items:center;margin-top:2px;
+}
+.hot-list li a:hover{color:var(--rose-deep)}
+.mini-list{list-style:none;margin:0;padding:10px 16px 14px;font-size:13.5px}
+.mini-list li{padding:5px 0;color:var(--ink-2)}
+.mini-list li span{color:var(--muted);font-size:12px;display:block}
+.side-cta{padding:16px;text-align:center}
+.side-cta p{font-size:13px;color:var(--muted);margin:0 0 10px}
+.side-cta .btn-primary{font-size:13.5px;padding:9px 18px;justify-content:center;width:100%}
+
+/* 搜索结果提示 */
+#searchFeedback{
+  display:none;margin:16px 0 0;padding:12px 16px;border-radius:var(--radius-sm);
+  background:var(--gold-soft);border:1px solid #efdcb6;color:#7a5a1c;font-size:14px;
+}
+#searchFeedback.show{display:block}
+.search-hit{outline:3px solid rgba(176,125,43,.55);outline-offset:3px;transition:outline .2s ease}
+
+/* ============ 页尾 ============ */
+.site-footer{
+  margin-top:46px;background:#201a26;color:#cfc6d6;font-size:14px;
+}
+.footer-inner{
+  max-width:1320px;margin:0 auto;padding:38px 20px 26px;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;
+}
+@media (max-width:860px){.footer-inner{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-inner{grid-template-columns:1fr}}
+.footer-brand{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.footer-brand .brand-name{color:#fff}
+.footer-brand .brand-sub{color:#9b90a6}
+.site-footer p{margin:0 0 10px;line-height:1.75;color:#a99fb3;font-size:13.5px}
+.site-footer h4{font-size:13.5px;color:#fff;margin-bottom:10px;letter-spacing:.6px}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:7px}
+.site-footer a{color:#bdb2c8;font-size:13.5px;text-decoration:none}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  border-top:1px solid #342b3c;padding:16px 20px;
+  max-width:1320px;margin:0 auto;font-size:12.5px;color:#8d8299;
+  display:flex;gap:14px;flex-wrap:wrap;align-items:center;
+}
+.footer-bottom .spacer{margin-left:auto}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <span class="dot" aria-hidden="true"></span>
+    <strong>本周更新</strong>
+    <span>新增 6 篇亲密关系沟通实录、3 份边界清单，并上线「冷战修复」专题问答</span>
+    <span class="spacer"></span>
+    <a href="#updates">查看更新条目</a>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="两性那点事首页">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <path d="M8 14.5c-2.2-1.7-3.6-3.4-3.6-5.3A3.1 3.1 0 0 1 8 6c1 0 1.9.5 2.6 1.3C11.3 6.5 12.2 6 13.2 6a3.1 3.1 0 0 1 3.6 3.2c0 1.9-1.4 3.6-3.6 5.3-1.2 1-2.6 1.9-2.6 1.9S9.2 15.5 8 14.5Z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/>
+          <circle cx="17.4" cy="16.6" r="2.6" stroke="#ffe9b8" stroke-width="1.6"/>
+          <path d="M15.6 18.6 13.9 20.4" stroke="#ffe9b8" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span>
+        <span class="brand-name">两性那点事</span>
+        <span class="brand-sub">RELATIONSHIP NOTES</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="主题导航">
+      <a href="#overview">领域概览</a>
+      <a href="#picks">精选条目</a>
+      <a href="#updates">最新更新</a>
+      <a href="#categories">分类入口</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">体验指南</a>
+      <a href="#faq">常见问答</a>
+      <a href="#comments">读者评论</a>
+      <a href="#news">相关资讯</a>
+    </nav>
+    <div class="header-tools">
+      <div class="search-box">
+        <label for="siteSearch" class="visually-hidden" style="position:absolute;left:-9999px">站内搜索</label>
+        <input id="siteSearch" type="search" placeholder="搜索条目 / 话题" autocomplete="off">
+        <button type="button" id="searchBtn">查找</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<div class="wrap">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-grid">
+      <div>
+        <span class="hero-eyebrow">亲密关系科普 · 每周更新</span>
+        <h1 id="heroTitle"><span class="h1-mark">两性那点事</span></h1>
+        <p class="hero-lead">
+          把恋爱、婚姻、同居与长期相处中的难题拆开讲：怎么开口谈钱与性、吵架后如何收场、
+          边界被越界时怎么表达。这里有可对照的真实沟通实录、可自测的清单，
+          以及不带说教的关系判断方法。
+        </p>
+        <div class="hero-meta">
+          <div><b>186</b>篇沟通实录</div>
+          <div><b>42</b>份自测清单</div>
+          <div><b>9</b>个主题频道</div>
+          <div><b>每周三</b>更新</div>
+        </div>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#picks">看本周精选条目</a>
+          <a class="btn-outline" href="#guide">先读入门路径</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 340 300" role="presentation">
+          <defs>
+            <linearGradient id="gA" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#f3dbe4"/><stop offset="1" stop-color="#e3c3d2"/>
+            </linearGradient>
+            <linearGradient id="gB" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#cfe6e3"/><stop offset="1" stop-color="#a9cfca"/>
+            </linearGradient>
+            <linearGradient id="gC" x1="0" y1="1" x2="1" y2="0">
+              <stop offset="0" stop-color="#c04a6b"/><stop offset="1" stop-color="#8f2f4c"/>
+            </linearGradient>
+          </defs>
+          <circle cx="170" cy="150" r="118" fill="url(#gA)" opacity=".55"/>
+          <circle cx="170" cy="150" r="86" fill="#fff" opacity=".7"/>
+          <path d="M112 158c-22-17-36-34-36-53a31 31 0 0 1 36-32c10 0 19 5 26 13 7-8 16-13 26-13a31 31 0 0 1 36 32c0 19-14 36-36 53-12 10-26 19-26 19s-14-9-26-19Z" fill="url(#gC)" opacity=".92"/>
+          <circle cx="248" cy="196" r="30" fill="none" stroke="url(#gB)" stroke-width="9"/>
+          <path d="M227 217l-22 22" stroke="url(#gB)" stroke-width="9" stroke-linecap="round"/>
+          <g fill="#fff" opacity=".9">
+            <rect x="46" y="52" width="86" height="9" rx="4.5"/>
+            <rect x="46" y="70" width="58" height="9" rx="4.5" opacity=".7"/>
+          </g>
+          <g fill="#4b2f52" opacity=".18">
+            <rect x="196" y="52" width="96" height="46" rx="10"/>
+          </g>
+          <g fill="#8f2f4c">
+            <circle cx="214" cy="66" r="4"/><circle cx="230" cy="66" r="4"/><circle cx="246" cy="66" r="4"/>
+            <rect x="212" y="80" width="66" height="5" rx="2.5" opacity=".55"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="layout">
+
+    <!-- 左栏频道 -->
+    <aside class="col-left" aria-label="频道索引">
+      <div class="side-block">
+        <div class="side-title">频道索引</div>
+        <nav class="channel-nav" aria-label="内容频道">
+          <a href="#categories">恋爱初期 <i>28</i></a>
+          <a href="#categories">长期同居 <i>31</i></a>
+          <a href="#categories">婚姻经营 <i>24</i></a>
+          <a href="#categories">冲突修复 <i>19</i></a>
+          <a href="#categories">性与亲密 <i>22</i></a>
+          <a href="#categories">金钱与家务 <i>16</i></a>
+          <a href="#categories">原生家庭 <i>13</i></a>
+          <a href="#categories">分手与告别 <i>11</i></a>
+          <a href="#categories">自我成长 <i>22</i></a>
+        </nav>
+      </div>
+      <div class="side-block">
+        <div class="side-title">本周自测</div>
+        <div class="side-note">
+          <b>「冷战耐受度」12 题自测</b><br>
+          帮你看清自己在沉默期里真正需要的是什么，附 5 种破冰开场句。
+        </div>
+        <div class="side-cta">
+          <p>每周三开放新题组</p>
+          <a class="btn-primary" href="#faq">看自测说明</a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- 主内容 -->
+    <div class="col-main">
+
+      <!-- 1 领域概览 -->
+      <section class="section" id="overview" aria-labelledby="overviewTitle">
+        <div class="section-head">
+          <h2 id="overviewTitle">亲密关系里都在讨论什么</h2>
+          <span class="desc">约 430 字 · 领域概览</span>
+        </div>
+        <div class="card overview">
+          <p>
+            围绕<span class="hl">两性那点事</span>展开的内容，大致可以分成五条主线。第一条是恋爱初期的判断与节奏：什么时候确认关系、对方不主动是不是不感兴趣、
+            异地多久见一次算正常。第二条是长期同居与婚姻经营，重点落在生活分工、金钱透明度、亲戚往来这些每天都会碰到的细节上。
+          </p>
+          <p>
+            第三条是冲突与修复。吵架本身不致命，真正拉开差距的是吵完之后怎么收场——是冷战三天，还是有人先递台阶。
+            第四条是性与亲密，包括欲望差异、频率分歧、身体边界和避孕沟通，这部分内容常被跳过，却是很多矛盾的源头。
+            第五条是自我成长与告别，涉及依恋类型、情绪触发点、分手后的收尾与重建。
+          </p>
+          <p>
+            当前值得关注的具体方向有三类。一是<strong>具体场景脚本</strong>，比如「要钱怎么开口」「见家长前要谈清楚什么」，
+            这类内容能直接拿去用；二是<strong>关系自测与对照表</strong>，帮助你判断自己处在哪一种相处模式里；
+            三是<strong>真实沟通实录</strong>，把一段完整对话摊开来看双方在哪里错位。这三类内容互为补充，
+            比笼统的「多沟通」有用得多。
+          </p>
+        </div>
+      </section>
+
+      <!-- 搜索结果提示 -->
+      <div id="searchFeedback" role="status" aria-live="polite"></div>
+
+      <!-- 2 精选内容推荐 -->
+      <section class="section" id="picks" aria-labelledby="picksTitle">
+        <div class="section-head">
+          <h2 id="picksTitle">本周精选条目</h2>
+          <span class="desc">6 条 · 可直接对照阅读</span>
+        </div>
+        <div class="pick-grid">
+
+          <article class="pick-card searchable">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/goutong-shilu12/400/300" width="400" height="300" loading="lazy" alt="情侣在餐桌前谈钱的沟通实录封面">
+              <span class="kind">沟通实录</span>
+            </div>
+            <div class="body">
+              <h3>第一次谈钱：把「谁付」说清楚的三轮对话</h3>
+              <p>完整记录一对交往七个月的情侣如何从「你请我我请你」过渡到共同账户。重点不在结论，而在第三轮里那句把气氛从防御拉回合作的开场方式。</p>
+              <div class="tag-row"><span class="tag rose">金钱观</span><span class="tag">恋爱初期</span><span class="tag gold">高收藏</span></div>
+              <div class="card-foot"><span>更新 11-26</span><span class="hot">热度 9.4</span></div>
+            </div>
+          </article>
+
+          <article class="pick-card searchable">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/lengzhan-poju07/400/300" width="400" height="300" loading="lazy" alt="冷战修复专题的破冰对话界面截图">
+              <span class="kind">冲突修复</span>
+            </div>
+            <div class="body">
+              <h3>冷战第三天怎么破冰：9 句不丢面子的开场</h3>
+              <p>把破冰句按「责任在谁」分成三组，每组给了适用场景和可能回应。核心原则是先处理情绪再处理事情，避免一开口就重提旧账。</p>
+              <div class="tag-row"><span class="tag rose">冷战</span><span class="tag">吵架收场</span></div>
+              <div class="card-foot"><span>更新 11-25</span><span class="hot">热度 9.1</span></div>
+            </div>
+          </article>
+
+          <article class="pick-card searchable">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/bianjie-qingdan21/400/300" width="400" height="300" loading="lazy" alt="关系边界清单打印稿摊在桌上">
+              <span class="kind">自测清单</span>
+            </div>
+            <div class="body">
+              <h3>关系边界清单：24 条让你确认「这是不是越界」</h3>
+              <p>覆盖手机查看、异性朋友、家庭介入、时间占用四类场景。每条都给了「可以接受／需要沟通／明确越界」的判断参考，适合两个人一起过一遍。</p>
+              <div class="tag-row"><span class="tag rose">边界感</span><span class="tag">信任</span><span class="tag gold">工具</span></div>
+              <div class="card-foot"><span>更新 11-24</span><span class="hot">热度 8.8</span></div>
+            </div>
+          </article>
+
+          <article class="pick-card searchable">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/yilian-leixing33/400/300" width="400" height="300" loading="lazy" alt="依恋类型对照图卡与笔记">
+              <span class="kind">心理科普</span>
+            </div>
+            <div class="body">
+              <h3>焦虑型遇上回避型：为什么越追越远</h3>
+              <p>不讲抽象理论，只讲四种典型回合：追问—沉默、示弱—回避、爆发—失联、妥协—冷却。每个回合都给了一个可以打断循环的具体动作。</p>
+              <div class="tag-row"><span class="tag rose">依恋类型</span><span class="tag">情绪触发</span></div>
+              <div class="card-foot"><span>更新 11-23</span><span class="hot">热度 8.6</span></div>
+            </div>
+          </article>
+
+          <article class="pick-card searchable">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/qinmi-pinlv19/400/300" width="400" height="300" loading="lazy" alt="亲密频率沟通话题的讨论卡片">
+              <span class="kind">性与亲密</span>
+            </div>
+            <div class="body">
+              <h3>欲望不同频怎么办：从「拒绝」到「协商」的四步</h3>
+              <p>先区分「今天不想」和「长期低欲望」，两种情况的处理路径完全不同。文中给了一次完整协商示范，把频率话题从指责变成可调整的约定。</p>
+              <div class="tag-row"><span class="tag rose">欲望差异</span><span class="tag">沟通脚本</span></div>
+              <div class="card-foot"><span>更新 11-22</span><span class="hot">热度 8.5</span></div>
+            </div>
+          </article>
+
+          <article class="pick-card searchable">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/jian-jiazhang14/400/300" width="400" height="300" loading="lazy" alt="见家长前准备清单与对话要点">
+              <span class="kind">阶段节点</span>
+            </div>
+            <div class="body">
+              <h3>见家长之前，两个人必须先谈拢的 7 件事</h3>
+              <p>包括对婚礼规模的预期、是否与父母同住、节假日在哪过、育儿分工的基本态度。每件事给了「先问什么」和「什么答案是危险信号」。</p>
+              <div class="tag-row"><span class="tag rose">见家长</span><span class="tag">原生家庭</span><span class="tag">婚姻经营</span></div>
+              <div class="card-foot"><span>更新 11-21</span><span class="hot">热度 8.3</span></div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 3 最新更新 -->
+      <section class="section" id="updates" aria-labelledby="updatesTitle">
+        <div class="section-head">
+          <h2 id="updatesTitle">最新更新动态</h2>
+          <span class="desc">8 条 · 按时间倒序</span>
+        </div>
+        <div class="card">
+          <ul class="update-list searchable">
+            <li><span class="t">11-28</span><span class="n">「家务分工表」模板上线<small>含 32 项日常任务拆分与轮换规则，可直接打印填写</small></span><span class="badge">新模板</span></li>
+            <li><span class="t">11-27</span><span class="n">冷战修复专题新增第 4 篇<small>讲「谁先低头」背后的权力感，附 3 段真实对话</small></span><span class="badge">专题更新</span></li>
+            <li><span class="t">11-26</span><span class="n">金钱观沟通实录连载完结<small>三轮对话全部放出，含共同账户试运行两个月的复盘</small></span><span class="badge">连载完结</span></li>
+            <li><span class="t">11-25</span><span class="n">依恋类型自测题组更新至 24 题<small>新增回避型细分维度，结果页给出对应相处建议</small></span><span class="badge">自测更新</span></li>
+            <li><span class="t">11-24</span><span class="n">读者问答：异地恋多久见一次合理<small>整理了 37 条读者回答，按交往时长分组呈现</small></span><span class="badge">问答汇总</span></li>
+            <li><span class="t">11-23</span><span class="n">性与亲密频道新增避孕沟通脚本<small>覆盖初次沟通、更换方式、出现意外三种情境</small></span><span class="badge">新脚本</span></li>
+            <li><span class="t">11-22</span><span class="n">「分手收尾清单」修订版发布<small>补充共同财物、社交账号、共同朋友三部分处理建议</small></span><span class="badge">内容修订</span></li>
+            <li><span class="t">11-21</span><span class="n">原生家庭频道上线「父母介入」专题<small>聚焦婚房、彩礼、育儿观念三类高频分歧</small></span><span class="badge">新专题</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 4 分类入口 -->
+      <section class="section" id="categories" aria-labelledby="catTitle">
+        <div class="section-head">
+          <h2 id="catTitle">按场景找内容</h2>
+          <span class="desc">8 个分类 · 点击定位</span>
+        </div>
+        <div class="cat-grid">
+          <a class="cat-item" href="#picks"><b>恋爱初期</b><span>确认关系、节奏与试探</span></a>
+          <a class="cat-item" href="#deep"><b>冲突修复</b><span>吵架、冷战、道歉与收场</span></a>
+          <a class="cat-item" href="#picks"><b>金钱与家务</b><span>AA、共同账户、分工表</span></a>
+          <a class="cat-item" href="#picks"><b>性与亲密</b><span>欲望差异、边界、避孕沟通</span></a>
+          <a class="cat-item" href="#deep"><b>依恋类型</b><span>焦虑、回避、安全型相处</span></a>
+          <a class="cat-item" href="#picks"><b>原生家庭</b><span>父母介入、彩礼、婚房分歧</span></a>
+          <a class="cat-item" href="#guide"><b>长期同居</b><span>作息、空间、生活节奏磨合</span></a>
+          <a class="cat-item" href="#news"><b>分手与告别</b><span>收尾清单、共同财物处理</span></a>
+        </div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="section" id="deep" aria-labelledby="deepTitle">
+        <div class="card deep searchable">
+          <h2 id="deepTitle">深度解析：同样是吵架，为什么有人越吵越近</h2>
+          <p>
+            把关系里的冲突摊开看，会发现真正决定走向的不是吵得多凶，而是三件事：吵的是不是同一件事、有没有留退路、收场时谁先递台阶。
+            下面按这三条拆开讲，并结合具体条目说明怎么判断。
+          </p>
+
+          <h3>一、吵架的三种类型，处理方式完全不同</h3>
+          <p>
+            第一种是<strong>需求错位型</strong>。比如一方想要更多陪伴，另一方以为对方在质疑自己的能力。这类冲突的关键是把需求翻译成具体请求，
+            「你最近都不陪我」改成「这周能不能留一个晚上只有我们两个」。
+          </p>
+          <p>
+            第二种是<strong>规则分歧型</strong>，涉及钱怎么花、节假日在哪过、朋友聚会到几点。这类冲突靠情绪安抚解决不了，
+            必须落到可执行的约定上，比如「超过十一点提前发一条消息」。
+          </p>
+          <p>
+            第三种是<strong>旧账累积型</strong>。表面在争一件小事，实际是三次未被回应的失望叠加。
+            这类冲突里最有效的动作往往不是解释，而是先承认「这件事我之前确实没接住」。
+          </p>
+
+          <h3>二、判断一段关系是否健康的四个观察点</h3>
+          <ul>
+            <li><strong>修复速度</strong>：从冲突爆发到恢复正常交流用了多久，是几小时还是几天。</li>
+            <li><strong>话题安全度</strong>：有没有一些话一说出口就必然引爆，说明那里长期没有被处理。</li>
+            <li><strong>边界一致性</strong>：说好的规则是否双方都遵守，还是只对一方生效。</li>
+            <li><strong>第三方介入程度</strong>：出现分歧时是否总要拉父母、朋友来评理。</li>
+          </ul>
+
+          <div class="callout">
+            一个实用判断：如果每次冲突后你们都能说出「这次我明白了你什么」，哪怕过程难看，这段关系仍在往前；
+            如果每次收场都靠一方妥协或干脆不提，问题只是被压下去了。
+          </div>
+
+          <h3>三、道歉为什么常常没用</h3>
+          <p>
+            很多道歉失败，是因为只说了「对不起」而没有说清三件事：我做了什么、这件事对你造成了什么影响、下次我具体会怎么做。
+            缺少第三条时，对方接收到的信号是「这事还会再发生」。
+          </p>
+          <p>
+            另一个常见问题是道歉里夹带解释。「对不起，但你也……」这类句式会让前一句直接作废。
+            如果确实有需要澄清的部分，放到情绪落地之后再谈，效果会好很多。
+          </p>
+
+          <h3>四、长期关系里更值得投入的两件事</h3>
+          <p>
+            一是<strong>日常的低成本连接</strong>，比如每天十分钟不看手机的对话、出门前的一句交代。
+            这类动作积累起来，会在冲突时提供缓冲。二是<strong>定期的关系复盘</strong>，
+            每月一次，只谈三件事：这个月哪件事让我觉得被照顾到、哪件事让我不太舒服、下个月想一起做点什么。
+          </p>
+          <p>
+            比起偶尔的隆重表达，这两件事更能解释为什么有些伴侣看起来平淡却很稳。
+          </p>
+        </div>
+      </section>
+
+      <!-- 6 体验指南 -->
+      <section class="section" id="guide" aria-labelledby="guideTitle">
+        <div class="section-head">
+          <h2 id="guideTitle">怎么读、先读什么</h2>
+          <span class="desc">4 步消费路径</span>
+        </div>
+        <div class="steps">
+          <div class="step searchable">
+            <div class="num" aria-hidden="true"></div>
+            <div>
+              <h3>先定位自己处在哪个阶段</h3>
+              <p>刚认识、稳定交往、同居、已婚，四个阶段对应的内容差别很大。先看阶段，再看具体条目，能省掉大量「看了用不上」的时间。</p>
+            </div>
+          </div>
+          <div class="step searchable">
+            <div class="num" aria-hidden="true"></div>
+            <div>
+              <h3>优先读带完整对话的实录</h3>
+              <p>只给结论的文章容易看懂但难用。带完整对话的实录能看到双方在哪一句开始错位，这类内容更适合照着改自己的说法。</p>
+            </div>
+          </div>
+          <div class="step searchable">
+            <div class="num" aria-hidden="true"></div>
+            <div>
+              <h3>用清单做一次对照，而不是打分</h3>
+              <p>自测清单的价值在于发现「原来这也算越界」，不在于算出多少分。建议两个人各填一份再交换看，差异最大的那几条就是最该谈的。</p>
+            </div>
+          </div>
+          <div class="step searchable">
+            <div class="num" aria-hidden="true"></div>
+            <div>
+              <h3>判断一个条目值不值得投入时间</h3>
+              <p>看三点：是否给了具体场景、是否给了可复述的句子、是否说明了什么情况下不适用。三点齐备的条目通常能直接用；只讲道理的可先跳过。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7 FAQ -->
+      <section class="section" id="faq" aria-labelledby="faqTitle">
+        <div class="section-head">
+          <h2 id="faqTitle">常见问答</h2>
+          <span class="desc">6 问 · 点击展开</span>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>第一次接触这类内容，从哪个条目开始看比较好？</summary>
+            <div class="ans">
+              <p>建议从「关系边界清单：24 条」开始。它覆盖面广、门槛低，看完能大致判断自己当前最需要补的是沟通、边界还是冲突处理，再按结果去挑具体条目。</p>
+              <p>如果正处在激烈冲突中，可以先看「冷战第三天怎么破冰」，处理完当下再回头补基础内容。</p>
+            </div>
+          </details>
+          <details>
+            <summary>焦虑型和回避型到底有什么区别？</summary>
+            <div class="ans">
+              <p>焦虑型在关系里倾向于靠近确认，对方回消息慢就容易联想成「不在乎我」；回避型在压力下倾向于拉开距离，越被追问越想退。</p>
+              <p>两者不是对立标签，很多人是混合型，在不同关系里表现不同。关键差别在于压力下的第一反应是靠近还是撤退。</p>
+            </div>
+          </details>
+          <details>
+            <summary>这类内容一般多久更新一次？</summary>
+            <div class="ans">
+              <p>沟通实录与自测清单每周三更新一批，性与亲密和原生家庭两个频道为双周更新。专题类内容通常连载三到五篇后完结，完结时会出汇总页。</p>
+              <p>公告条会提前写明本周新增的具体条目，方便判断是否与自己相关。</p>
+            </div>
+          </details>
+          <details>
+            <summary>吵架后一定要有人先道歉吗？</summary>
+            <div class="ans">
+              <p>不一定，但一定要有人先做「降低对抗」的动作。这个动作可以是道歉，也可以是递一杯水、说一句「我们先停一下，晚点再谈」。</p>
+              <p>真正要避免的是双方都在等对方先动，沉默时间越长，后续要处理的情绪就越多。</p>
+            </div>
+          </details>
+          <details>
+            <summary>欲望不同频算不算关系出问题？</summary>
+            <div class="ans">
+              <p>频率差异本身很常见，不算问题。真正需要关注的是差异出现后有没有被讨论，以及被拒绝的一方能否不被理解为「不被爱」。</p>
+              <p>如果一方长期压抑、另一方长期感到被否定，才需要认真处理。</p>
+            </div>
+          </details>
+          <details>
+            <summary>怎么判断一段关系该继续还是该结束？</summary>
+            <div class="ans">
+              <p>可以看三个信号：问题是否反复出现且始终没有推进、你是否在这段关系里越来越不像自己、是否已经不敢提任何要求。</p>
+              <p>单次冲突不构成判断依据，长期趋势才是。建议先做一次完整复盘，再决定是否收尾。</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8 用户评论 -->
+      <section class="section" id="comments" aria-labelledby="commentsTitle">
+        <div class="section-head">
+          <h2 id="commentsTitle">读者怎么说</h2>
+          <span class="desc">14 条 · 来自读者留言</span>
+        </div>
+        <div class="comments searchable">
+          <div class="comment"><div class="who"><span class="avatar" style="background:#c04a6b">苏</span><b>苏念</b><time>11-28</time></div><p>边界清单和我对象一起填的，差得最多的是「异性朋友单独吃饭」那条，聊了两个小时，反而比吵架有用。</p><span class="ref">关于：关系边界清单</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#4b2f52">陈</span><b>陈屿</b><time>11-28</time></div><p>冷战那篇的第三组开场句我试了，说了「我不是要赢，我是想跟你把这事说完」，对面愣了十几秒然后开口了。</p><span class="ref">关于：冷战第三天怎么破冰</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#2f6f6a">林</span><b>林小满</b><time>11-27</time></div><p>依恋类型那篇讲得比较克制，没有把回避型说成坏人，这点我很认可。我自己就是压力大就想消失的那种。</p><span class="ref">关于：焦虑型遇上回避型</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#b07d2b">何</span><b>何一舟</b><time>11-27</time></div><p>谈钱那篇第三轮对话有点理想化，现实中对方未必配合。不过那句开场确实好用，我改了一下用上了。</p><span class="ref">关于：第一次谈钱</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#8f2f4c">周</span><b>周晚</b><time>11-26</time></div><p>见家长那七件事我是倒着看的，先看危险信号那部分，然后发现我们已经踩了两条。</p><span class="ref">关于：见家长之前</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#4b2f52">吴</span><b>吴亦然</b><time>11-26</time></div><p>欲望差异那篇的四步我读了两遍。以前一直以为对方拒绝就是不爱我，现在知道要先分辨「今天不想」和「长期低欲望」。</p><span class="ref">关于：欲望不同频怎么办</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#2f6f6a">郑</span><b>郑嘉禾</b><time>11-25</time></div><p>想看更多关于「一方父母长期同住」的内容，现在专题里只有一小段，不太够。</p><span class="ref">关于：原生家庭专题</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#c04a6b">许</span><b>许南枝</b><time>11-25</time></div><p>家务分工表我们打印了贴在冰箱上，第一周还行，第二周就没人填了。建议加一条怎么维持的说明。</p><span class="ref">关于：家务分工表</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#b07d2b">沈</span><b>沈迟</b><time>11-24</time></div><p>道歉那节说得挺准，我以前老在道歉后面加「但是」，对方每次都说我根本没认错，我还不服气。</p><span class="ref">关于：深度解析</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#4b2f52">方</span><b>方枝意</b><time>11-24</time></div><p>整体内容质量不错，就是有些条目偏长，地铁上看不完，希望能出个三句话版本。</p><span class="ref">关于：内容形式</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#2f6f6a">罗</span><b>罗清晏</b><time>11-23</time></div><p>分手收尾清单很实用，共同朋友那部分我完全没想到，处理不好确实会很难看。</p><span class="ref">关于：分手收尾清单</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#8f2f4c">高</span><b>高予安</b><time>11-23</time></div><p>异地恋多久见一次那篇，37 条回答看完发现没有标准答案，但看到别人也这样，心里舒服不少。</p><span class="ref">关于：读者问答汇总</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#c04a6b">叶</span><b>叶知秋</b><time>11-22</time></div><p>避孕沟通脚本建议再补一个「对方不愿意谈怎么办」的情境，现实里这种情况挺多的。</p><span class="ref">关于：避孕沟通脚本</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#b07d2b">顾</span><b>顾长明</b><time>11-21</time></div><p>每月复盘那条我坚持了三个月，最大的变化是吵架时能想起来「上个月他提过这件事」，火气会小一点。</p><span class="ref">关于：深度解析</span></div>
+        </div>
+      </section>
+
+      <!-- 9 相关资讯 -->
+      <section class="section" id="news" aria-labelledby="newsTitle">
+        <div class="section-head">
+          <h2 id="newsTitle">相关资讯</h2>
+          <span class="desc">6 条 · 近期动态</span>
+        </div>
+        <div class="news searchable">
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-hunyin07/600/400" width="600" height="400" loading="lazy" alt="婚恋心理科普专题上线页面截图">
+            <div>
+              <div class="date">2026-11-28</div>
+              <h3>「婚恋心理科普」专栏新增父母介入专题</h3>
+              <p>聚焦婚房出资、彩礼协商、育儿观念三类高频分歧，每类给出一次完整三方沟通示范。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-qinglv12/600/400" width="600" height="400" loading="lazy" alt="情侣沟通课程报名页面">
+            <div>
+              <div class="date">2026-11-26</div>
+              <h3>线下「伴侣沟通工作坊」12 月场开放报名</h3>
+              <p>两天课程，围绕冲突修复与金钱话题展开，限 24 人，需两人同时参加。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-shuju23/600/400" width="600" height="400" loading="lazy" alt="关系满意度调查数据图表">
+            <div>
+              <div class="date">2026-11-24</div>
+              <h3>社区年度关系满意度调查结果发布</h3>
+              <p>回收 4200 份问卷，家务分工公平感与关系满意度相关性最高，超过收入因素。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-bianjie31/600/400" width="600" height="400" loading="lazy" alt="边界感主题讨论帖合集封面">
+            <div>
+              <div class="date">2026-11-22</div>
+              <h3>「手机能不能看」话题讨论量一周翻三倍</h3>
+              <p>社区内相关帖子从 60 余条增至 200 余条，多数讨论集中在「查看后信任是否可恢复」。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-yilian44/600/400" width="600" height="400" loading="lazy" alt="依恋类型测评工具界面">
+            <div>
+              <div class="date">2026-11-20</div>
+              <h3>依恋类型自测工具更新，新增混合型判定</h3>
+              <p>题组从 18 题扩充至 24 题，结果页由单一类型改为倾向比例，并给出对应的相处建议。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-fenshou55/600/400" width="600" height="400" loading="lazy" alt="分手收尾清单修订版文档">
+            <div>
+              <div class="date">2026-11-18</div>
+              <h3>分手收尾清单修订版发布，补充共同财物处理</h3>
+              <p>新增共同租房、联名账户、宠物归属三类情形的处理顺序建议，并附沟通模板。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="section" id="related" aria-labelledby="relTitle">
+        <div class="section-head">
+          <h2 id="relTitle">延伸方向</h2>
+          <span class="desc">8 个 · 具体方向词</span>
+        </div>
+        <div class="rel-tags">
+          <a href="#deep">冲突修复 <i>19篇</i></a>
+          <a href="#picks">非暴力沟通四步 <i>脚本</i></a>
+          <a href="#deep">依恋类型对照 <i>自测</i></a>
+          <a href="#picks">共同账户试运行 <i>复盘</i></a>
+          <a href="#guide">同居作息磨合 <i>清单</i></a>
+          <a href="#faq">冷战耐受度自测 <i>12题</i></a>
+          <a href="#news">分手收尾清单 <i>修订版</i></a>
+          <a href="#picks">避孕沟通脚本 <i>3情境</i></a>
+        </div>
+      </section>
+
+      <!-- 11 热门榜单 -->
+      <section class="section" id="rank" aria-labelledby="rankTitle">
+        <div class="section-head">
+          <h2 id="rankTitle">本月收藏榜</h2>
+          <span class="desc">按读者收藏数排序</span>
+        </div>
+        <div class="card">
+          <ol class="rank searchable">
+            <li><span class="idx">01</span><span class="name">关系边界清单：24 条<small>手机、异性朋友、家庭介入、时间占用</small></span><span class="score">收藏 3821</span></li>
+            <li><span class="idx">02</span><span class="name">冷战第三天怎么破冰<small>9 句按责任归属分组</small></span><span class="score">收藏 3106</span></li>
+            <li><span class="idx">03</span><span class="name">第一次谈钱：三轮对话<small>从各付各到共同账户</small></span><span class="score">收藏 2744</span></li>
+            <li><span class="idx">04</span><span class="name">焦虑型遇上回避型<small>四种典型回合与打断动作</small></span><span class="score">收藏 2519</span></li>
+            <li><span class="idx">05</span><span class="name">见家长之前必须谈拢的 7 件事<small>含危险信号判断</small></span><span class="score">收藏 2287</span></li>
+            <li><span class="idx">06</span><span class="name">欲望不同频的四步协商<small>区分短期与长期低欲望</small></span><span class="score">收藏 1963</span></li>
+            <li><span class="idx">07</span><span class="name">家务分工表模板<small>32 项任务与轮换规则</small></span><span class="score">收藏 1708</span></li>
+            <li><span class="idx">08</span><span class="name">分手收尾清单修订版<small>共同财物与社交账号处理</small></span><span class="score">收藏 1522</span></li>
+          </ol>
+        </div>
+      </section>
+
+    </div><!-- /col-main -->
+
+    <!-- 右栏 -->
+    <aside class="col-right" aria-label="辅助栏">
+      <div class="side-block">
+        <div class="side-title">正在热读</div>
+        <ol class="hot-list">
+          <li><a href="#picks">关系边界清单 24 条</a></li>
+          <li><a href="#picks">冷战第三天怎么破冰</a></li>
+          <li><a href="#picks">第一次谈钱的三轮对话</a></li>
+          <li><a href="#picks">焦虑型遇上回避型</a></li>
+          <li><a href="#faq">欲望不同频算不算问题</a></li>
+        </ol>
+      </div>
+      <div class="side-block">
+        <div class="side-title">本周话题</div>
+        <ul class="mini-list">
+          <li>手机能不能看<span>参与讨论 214 人</span></li>
+          <li>异地恋多久见一次<span>参与讨论 178 人</span></li>
+          <li>家务分工怎么轮换<span>参与讨论 143 人</span></li>
+          <li>要不要和父母同住<span>参与讨论 121 人</span></li>
+        </ul>
+      </div>
+      <div class="side-block">
+        <div class="side-title">更新节奏</div>
+        <div class="side-note">
+          沟通实录与自测清单：<b>每周三</b><br>
+          性与亲密、原生家庭频道：<b>双周</b><br>
+          专题连载：三至五篇完结
+        </div>
+      </div>
+    </aside>
+
+  </div><!-- /layout -->
+</div><!-- /wrap -->
+</main>
+
+<!-- 页尾 -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M8 14.5c-2.2-1.7-3.6-3.4-3.6-5.3A3.1 3.1 0 0 1 8 6c1 0 1.9.5 2.6 1.3C11.3 6.5 12.2 6 13.2 6a3.1 3.1 0 0 1 3.6 3.2c0 1.9-1.4 3.6-3.6 5.3-1.2 1-2.6 1.9-2.6 1.9S9.2 15.5 8 14.5Z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/>
+            <circle cx="17.4" cy="16.6" r="2.6" stroke="#ffe9b8" stroke-width="1.6"/>
+          </svg>
+        </span>
+        <span>
+          <span class="brand-name">两性那点事</span>
+          <span class="brand-sub">RELATIONSHIP NOTES</span>
+        </span>
+      </div>
+      <p>把亲密关系里的难题拆成可对照的场景、可复述的句子和可执行的清单，少讲道理，多给方法。</p>
+      <p>内容为情感科普与沟通参考，不构成心理诊断或法律建议。涉及严重心理困扰时，请寻求专业心理咨询或医疗机构帮助。</p>
+    </div>
+    <div>
+      <h4>内容频道</h4>
+      <ul>
+        <li><a href="#categories">恋爱初期</a></li>
+        <li><a href="#categories">长期同居</a></li>
+        <li><a href="#categories">婚姻经营</a></li>
+        <li><a href="#categories">冲突修复</a></li>
+        <li><a href="#categories">性与亲密</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>常用入口</h4>
+      <ul>
+        <li><a href="#picks">本周精选条目</a></li>
+        <li><a href="#updates">最新更新动态</a></li>
+        <li><a href="#guide">阅读路径指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#rank">本月收藏榜</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>社区</h4>
+      <ul>
+        <li><a href="#comments">读者留言</a></li>
+        <li><a href="#news">相关资讯</a></li>
+        <li><a href="#related">延伸方向</a></li>
+        <li><a href="#overview">领域概览</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 两性那点事 · 内容仅供阅读参考</span>
+    <span class="spacer"></span>
+    <span>共 186 篇沟通实录 · 42 份自测清单</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var input = document.getElementById('siteSearch');
+  var btn = document.getElementById('searchBtn');
+  var feedback = document.getElementById('searchFeedback');
+  var items = Array.prototype.slice.call(document.querySelectorAll('.searchable'));
+
+  function clearHits(){
+    items.forEach(function(el){ el.classList.remove('search-hit'); });
+  }
+
+  function runSearch(){
+    var q = (input.value || '').trim();
+    clearHits();
+    if(!q){
+      feedback.classList.remove('show');
+      feedback.textContent = '';
+      return;
+    }
+    var hits = [];
+    items.forEach(function(el){
+      if(el.textContent.indexOf(q) !== -1){
+        el.classList.add('search-hit');
+        hits.push(el);
+      }
+    });
+    feedback.classList.add('show');
+    if(hits.length === 0){
+      feedback.textContent = '没有找到与「' + q + '」相关的内容。可以试试「冷战」「边界」「谈钱」「依恋」等更短的关键词。';
+    }else{
+      feedback.textContent = '找到 ' + hits.length + ' 处与「' + q + '」相关的内容，已用金色边框标出。';
+      hits[0].scrollIntoView({behavior:'smooth', block:'center'});
+    }
+  }
+
+  btn.addEventListener('click', runSearch);
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+  input.addEventListener('input', function(){
+    if(!input.value.trim()){ clearHits(); feedback.classList.remove('show'); feedback.textContent=''; }
+  });
+})();
+</script>
+
+</body>
+              </html>
